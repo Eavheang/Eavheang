@@ -17,6 +17,17 @@ ABA PayWay checkout with KHQR and mobile deep links, wrapped in a reusable TypeS
 **[ZLI](https://github.com/RosMengHeang/ZLI)** &nbsp; ![Contributor](https://img.shields.io/badge/contributor-8B5CF6?style=flat-square)  
 A desktop workspace for AI coding agents, with Git worktrees, terminals and review in one place.
 
+### GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Eavheang&theme=tokyonight" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Eavheang&theme=tokyonight" height="160" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Eavheang&theme=tokyonight&hide_border=true&background=0F172A" height="160" />
+</p>
+
 ### Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
