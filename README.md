@@ -5,6 +5,7 @@ I build self-hosted AI that you can actually trust.
 [![Website](https://img.shields.io/badge/eavheang.me-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://eavheang.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oengeavheang)
 [![X](https://img.shields.io/badge/@Eavheang__-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Eavheang_)
+![Profile Views](https://komarev.com/ghpvc/?username=Eavheang&color=0EA5E9&style=flat-square&label=PROFILE+VIEWS)
 
 ### Work
 
